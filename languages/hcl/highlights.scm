@@ -57,12 +57,9 @@
   (quoted_template_start) ; "
   (quoted_template_end) ; "
   (template_literal) ; non-interpolation/directive content
-] @string
-
-[
   (heredoc_identifier) ; END
   (heredoc_start) ; << or <<-
-] @punctuation.delimiter
+] @string
 
 [
   (template_interpolation_start) ; ${
